@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fixture-python"
+version = "0.0.1"
+description = "Tiny Python fixture for reusable-python-ci.yml"
+requires-python = ">=3.12"
+dependencies = ["pytest"]
+
+[tool.setuptools]
+py-modules = ["fixture_python"]
+
+[tool.pytest.ini_options]
+testpaths = ["."]

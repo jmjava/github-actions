@@ -1,0 +1,9 @@
+{
+  "name": "fixture-node",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Tiny Node fixture for reusable-node-ci.yml",
+  "scripts": {
+    "test": "node --test"
+  }
+}
