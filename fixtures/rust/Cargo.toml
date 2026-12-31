@@ -1,0 +1,9 @@
+[package]
+name = "fixture_rust"
+version = "0.0.1"
+edition = "2021"
+description = "Tiny Rust fixture for reusable-rust-ci.yml"
+publish = false
+
+[lib]
+path = "src/lib.rs"
